@@ -137,33 +137,71 @@
     "status": "active"
   },
 
-{
-  "id": "aml-professional-pack",
-  "title": "AML Professional Pack™",
-  "tier": "pro",
-  "type": "Professional Pack",
-  "category": "compliance",
-  "price": 899,
-  "currency": "USD",
-  "image": "assets/products/aml-box.webp",
-  "description": "A comprehensive AML compliance implementation toolkit for FinTechs, Money Services Businesses and other regulated financial institutions.",
-  "features": [
-    "AML policies and procedures",
-    "AML risk assessment and methodology",
-    "Customer Due Diligence and Enhanced Due Diligence",
-    "Transaction monitoring and suspicious activity escalation",
-    "Independent testing and remediation resources",
-    "Governance, oversight and management reporting"
-  ],
-  "frameworks": [
-    "BSA",
-    "USA PATRIOT Act",
-    "FinCEN",
-    "FATF"
-  ],
-  "payment": "One-Time Purchase",
-  "status": "active"
-},
+  {
+    "id": "aml-professional-pack",
+    "title": "AML Professional Pack™",
+    "tier": "pro",
+    "type": "Professional Pack",
+    "category": "compliance",
+    "price": 899,
+    "currency": "USD",
+    "positioning": "Assess • Implement • Govern",
+    "description": "A comprehensive AML compliance implementation toolkit designed for FinTechs, Money Services Businesses and other regulated financial institutions.",
+    "image": "assets/products/aml-box.webp",
+    "topics": [
+      "Anti-Money Laundering",
+      "Bank Secrecy Act",
+      "Customer Due Diligence",
+      "Transaction Monitoring",
+      "AML Governance"
+    ],
+    "features": [
+      "AML Policies and Procedures",
+      "AML Risk Assessment and Methodology",
+      "Customer Due Diligence and Enhanced Due Diligence",
+      "Transaction Monitoring and Suspicious Activity Escalation",
+      "Independent Testing and Remediation Resources",
+      "Governance, Oversight and Management Reporting"
+    ],
+    "frameworks": [
+      {
+        "name": "Bank Secrecy Act",
+        "description": "U.S. statutory framework for anti-money laundering compliance."
+      },
+      {
+        "name": "USA PATRIOT Act",
+        "description": "Requirements supporting AML controls and customer identification."
+      },
+      {
+        "name": "FinCEN",
+        "description": "U.S. financial crimes regulatory requirements and guidance."
+      },
+      {
+        "name": "FATF Recommendations",
+        "description": "International standards for combating money laundering and terrorist financing."
+      }
+    ],
+    "included": [
+      {
+        "title": "AML Policies and Procedures",
+        "description": "Resources for documenting and implementing an AML compliance program."
+      },
+      {
+        "title": "AML Risk Assessment",
+        "description": "Methodology and tools for identifying and evaluating money laundering risks."
+      },
+      {
+        "title": "Customer Due Diligence",
+        "description": "Resources supporting customer identification, due diligence and enhanced due diligence."
+      },
+      {
+        "title": "Monitoring and Governance",
+        "description": "Resources for transaction monitoring, escalation, oversight and remediation."
+      }
+    ],
+    "payment": "One-Time Purchase",
+    "status": "draft"
+  },
   
   {
     "id": "iso27001-professional-pack",
