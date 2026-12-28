@@ -136,6 +136,35 @@
     "updated": "2026-07-31",
     "status": "active"
   },
+
+{
+  "id": "aml-professional-pack",
+  "title": "AML Professional Pack™",
+  "tier": "pro",
+  "type": "Professional Pack",
+  "category": "compliance",
+  "price": 899,
+  "currency": "USD",
+  "image": "assets/products/aml-box.webp",
+  "description": "A comprehensive AML compliance implementation toolkit for FinTechs, Money Services Businesses and other regulated financial institutions.",
+  "features": [
+    "AML policies and procedures",
+    "AML risk assessment and methodology",
+    "Customer Due Diligence and Enhanced Due Diligence",
+    "Transaction monitoring and suspicious activity escalation",
+    "Independent testing and remediation resources",
+    "Governance, oversight and management reporting"
+  ],
+  "frameworks": [
+    "BSA",
+    "USA PATRIOT Act",
+    "FinCEN",
+    "FATF"
+  ],
+  "payment": "One-Time Purchase",
+  "status": "active"
+},
+  
   {
     "id": "iso27001-professional-pack",
     "title": "ISO 27001 Professional Pack™",
