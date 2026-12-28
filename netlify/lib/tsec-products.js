@@ -26,6 +26,15 @@ export const TSEC_PRODUCTS = {
         downloadFilename: "SOC2_Professional_Pack.zip"
     },
 
+    "aml-professional-pack": {
+        productId: "aml-professional-pack",
+        productName: "AML Professional Pack™",
+        amount: "899.00",
+        currency: "USD",
+        blobKey: "aml/AML_Professional_Pack.zip",
+        downloadFilename: "AML_Professional_Pack.zip"
+     },
+    
     "iso27001-professional-pack": {
         productId: "iso27001-professional-pack",
         productName: "ISO 27001 Professional Pack\u2122",
